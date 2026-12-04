@@ -1,0 +1,34 @@
+### 2. `.github/workflows/build-resume.yml`
+Create this file inside `.github/workflows/`. It uses **XeLaTeX** (required if you use `fontspec` / custom fonts like Noto Sans) and automatically commits the updated `resume.pdf` back to your `main` branch whenever you edit `resume.tex`.
+
+```yaml
+name: Build Resume PDF
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'resume.tex'
+
+permissions:
+  contents: write
+
+jobs:
+  build_latex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile LaTeX document
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: resume.tex
+          compiler: xelatex
+
+      - name: Commit updated PDF
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: auto-update resume.pdf"
+          file_pattern: resume.pdf
