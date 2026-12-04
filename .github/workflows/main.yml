@@ -1,7 +1,3 @@
-### 2. `.github/workflows/build-resume.yml`
-Create this file inside `.github/workflows/`. It uses **XeLaTeX** (required if you use `fontspec` / custom fonts like Noto Sans) and automatically commits the updated `resume.pdf` back to your `main` branch whenever you edit `resume.tex`.
-
-```yaml
 name: Build Resume PDF
 
 on:
