@@ -1,0 +1,127 @@
+\documentclass[10pt, a4paper]{article}
+\usepackage[a4paper, top=1.2cm, bottom=1.2cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage{iftex}
+\ifLuaTeX
+  \usepackage{fontspec}
+  \usepackage[english, bidi=basic, provide=*]{babel}
+  \babelprovide[import, onchar=ids fonts]{english}
+  \babelfont{rm}{Noto Sans}
+\else\ifXeTeX
+  \usepackage{fontspec}
+  \usepackage[english]{babel}
+  \babelfont{rm}{Noto Sans}
+\else
+  \usepackage[english]{babel}
+  \usepackage{lmodern}
+\fi\fi
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\LARGE\textbf{Satendra Gupta}}\\[5pt]
+    {\small
+        \href{tel:+919129066771}{+91-9129066771} \;\textbar{}\;
+        \href{mailto:satendravron@gmail.com}{satendravron@gmail.com} \;\textbar{}\;
+        \href{https://linkedin.com/in/satendravgupta}{LinkedIn} \;\textbar{}\;
+        \href{https://github.com/satendravron}{GitHub} \;\textbar{}\;
+        \href{https://portfolio-tau-two-70.vercel.app/}{Portfolio}
+    }
+\end{center}
+
+% Summary
+\vspace{6pt}
+\noindent\textbf{SUMMARY}\par
+\vspace{2pt}\hrule\vspace{4pt}
+Computer Science undergraduate (B.Tech, expected May 2027) with experience supporting and optimizing citizen-facing e-service platforms at MPOnline Limited. Strong in SQL, REST APIs and log-based debugging, with a habit of breaking complex technical issues into simple steps. Builds API-integrated tools and analytics dashboards, and enjoys helping users get value from a product.
+
+% Education
+\vspace{8pt}
+\noindent\textbf{EDUCATION}\par
+\vspace{2pt}\hrule\vspace{4pt}
+\noindent\textbf{Vellore Institute of Technology} \hfill Bhopal, Madhya Pradesh, India\\
+\textit{Bachelor of Technology in Computer Science} \hfill Expected May 2027\\
+CGPA: 7.62/10 \textbar{} Coursework: DBMS, Computer Networks, OOP, Software Engineering
+
+
+% Experience
+\vspace{8pt}
+\noindent\textbf{EXPERIENCE}\par
+\vspace{2pt}\hrule\vspace{4pt}
+\noindent\textbf{MPOnline Limited} \hfill Bhopal, Madhya Pradesh, India\\
+\textit{AI/ML Intern \& Software Engineering Intern} \hfill May 2026 -- July 2026 (10 weeks)\\
+\textit{Python, Node.js, React.js, REST APIs, SQL, Git}
+\begin{itemize}[leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt]
+    \item Improved platform responsiveness for citizen-facing e-service portals by independently diagnosing backend bottlenecks through query analysis and optimizing database lookups and pagination.
+    \item Delivered production web modules within a 10-week timeline by scoping tasks, prioritizing open issues, and consistently meeting sprint deadlines.
+    \item Collaborated across a cross-functional engineering team to triage defects using system logs, validate fixes, and maintain reliable product releases.
+\end{itemize}}
+
+% Projects
+\vspace{8pt}
+\noindent\textbf{PROJECTS}\par
+\vspace{2pt}\hrule\vspace{4pt}
+
+\noindent\textbf{AI API Gateway \& Analytics Dashboard}\\
+\textit{REST APIs, Analytics Dashboard, Node.js, Redis, PostgreSQL, React}
+\begin{itemize}[leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt]
+    \item Built a centralized API gateway to route requests across multiple AI providers, cutting redundant API calls and operational costs by 30\% through smart caching.
+    \item Designed a live analytics dashboard tracking real-time token usage, latency, and error rates across 5,000+ simulated requests/min to surface performance risks and usage insights.
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{Mail Expert AI -- Automated Email Workflow Assistant}\\
+\textit{LLM APIs, Gmail API, Google OAuth 2.0, Node.js, React, Vercel}
+\begin{itemize}[leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt]
+    \item Built and deployed an AI-powered productivity tool that automates inbox triage, thread summarization, and context-aware reply drafting to speed up customer and team follow-ups.
+    \item Owned end-to-end product delivery from API integration and secure OAuth authentication to live cloud deployment, focusing on fast, reliable user workflows.
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{Real-Time Collaborative Code Execution Platform}\\
+\textit{WebSockets, Docker, PostgreSQL, Node.js, React}
+\begin{itemize}[leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt]
+    \item Created a multi-user web workspace enabling real-time collaboration and live state synchronization across concurrent sessions.
+    \item Implemented isolated execution environments with automated session logging in PostgreSQL to ensure platform security and reliable audit trails.
+\end{itemize}
+
+\vspace{8pt}
+
+\noindent\textbf{TECHNICAL SKILLS}\par
+
+\vspace{2pt}\hrule\vspace{4pt}
+
+\begin{itemize}[leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt]
+
+\item \textbf{Languages:} Python, SQL, JavaScript
+
+\item \textbf{Data \& Analytics:} Pandas, NumPy, EDA, Tableau, Data Visualization
+
+\item \textbf{Backend \& Integrations:} FastAPI, Node.js, REST APIs, API Integrations, OAuth 2.0, WebSockets, PostgreSQL, Redis
+
+\item \textbf{LLM \& AI:} LLM APIs, Prompt Engineering, Structured (JSON) Outputs, Tool Calling, Workflow Automation
+
+\item \textbf{Frontend \& Infra:} React.js, Docker, Git, GitHub, AWS (Fundamentals)
+
+\item \textbf{ML (basics):} scikit-learn, PyTorch, TensorFlow
+
+\end{itemize}
+
+% Certifications & Virtual Experience
+\vspace{8pt}
+\noindent\textbf{CERTIFICATIONS \& VIRTUAL EXPERIENCE}\par
+\vspace{2pt}\hrule\vspace{4pt}
+\begin{itemize}[leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt]
+    \item Google IT Support Certificate -- Google
+    \item Applied Machine Learning in Python -- University of Michigan
+    \item Exploratory Data Analysis -- FutureSkills Prime (Nasscom)
+    \item AWS Technical Essentials -- Amazon Web Services
+\end{itemize}
+
+\end{document}
